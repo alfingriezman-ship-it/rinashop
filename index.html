@@ -1,0 +1,479 @@
+<html class="scroll-smooth" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   RINACANTIKSHOP - Toko Online Luxury
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: 'Montserrat', sans-serif;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Playfair Display', serif;
+    }
+  </style>
+ </head>
+ <body class="bg-white text-gray-900">
+  <!-- Navbar -->
+  <nav class="w-full border-b border-gray-200">
+   <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a class="text-3xl font-playfair text-gray-900 font-bold tracking-wide" href="#">
+     RINACANTIKSHOP
+    </a>
+    <ul class="hidden md:flex space-x-10 font-semibold text-gray-700">
+     <li>
+      <a class="hover:text-gray-900 transition" href="#home">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-gray-900 transition" href="#products">
+       Produk
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-gray-900 transition" href="#about">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-gray-900 transition" href="#contact">
+       Kontak
+      </a>
+     </li>
+    </ul>
+    <div class="hidden md:flex space-x-6 items-center">
+     <a class="text-gray-700 hover:text-gray-900 transition text-lg" href="#">
+      <i class="fas fa-search">
+      </i>
+     </a>
+     <a class="text-gray-700 hover:text-gray-900 transition text-lg relative" href="#">
+      <i class="fas fa-shopping-cart">
+      </i>
+      <span class="absolute -top-2 -right-3 bg-red-600 text-white rounded-full text-xs w-5 h-5 flex items-center justify-center font-semibold">
+       3
+      </span>
+     </a>
+     <a class="text-gray-700 hover:text-gray-900 transition text-lg" href="#">
+      <i class="fas fa-user">
+      </i>
+     </a>
+    </div>
+    <button aria-label="Toggle menu" class="md:hidden text-gray-700 hover:text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-900" id="mobile-menu-button">
+     <i class="fas fa-bars text-2xl">
+     </i>
+    </button>
+   </div>
+   <div class="hidden md:hidden px-6 pb-4" id="mobile-menu">
+    <ul class="space-y-4 font-semibold text-gray-700">
+     <li>
+      <a class="block hover:text-gray-900 transition" href="#home">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-gray-900 transition" href="#products">
+       Produk
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-gray-900 transition" href="#about">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-gray-900 transition" href="#contact">
+       Kontak
+      </a>
+     </li>
+    </ul>
+    <div class="flex space-x-6 mt-4 text-gray-700">
+     <a class="hover:text-gray-900 transition text-lg" href="#">
+      <i class="fas fa-search">
+      </i>
+     </a>
+     <a class="hover:text-gray-900 transition text-lg relative" href="#">
+      <i class="fas fa-shopping-cart">
+      </i>
+      <span class="absolute -top-2 -right-3 bg-red-600 text-white rounded-full text-xs w-5 h-5 flex items-center justify-center font-semibold">
+       3
+      </span>
+     </a>
+     <a class="hover:text-gray-900 transition text-lg" href="#">
+      <i class="fas fa-user">
+      </i>
+     </a>
+    </div>
+   </div>
+  </nav>
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-br from-gray-100 via-white to-gray-100 overflow-hidden" id="home">
+   <div class="max-w-7xl mx-auto px-6 py-20 flex flex-col-reverse md:flex-row items-center md:items-start gap-12 md:gap-20">
+    <div class="md:w-1/2 text-center md:text-left">
+     <h1 class="text-5xl md:text-6xl font-playfair font-extrabold text-gray-900 leading-tight mb-6">
+      RINACANTIKSHOP
+     </h1>
+     <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-lg">
+      Toko online kosmetik dan perawatan kulit dengan sentuhan kemewahan. Temukan produk premium untuk kecantikan alami Anda.
+     </p>
+     <a class="inline-block bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-500 text-gray-900 font-semibold px-8 py-3 rounded-lg shadow-lg hover:shadow-xl transition" href="#products">
+      Belanja Sekarang
+     </a>
+    </div>
+    <div class="md:w-1/2 flex justify-center md:justify-end">
+     <img alt="Tampilan produk kecantikan mewah dengan botol parfum, krim wajah, dan lipstik berwarna emas dan hitam di atas meja kaca" class="w-full max-w-md rounded-3xl shadow-2xl" height="600" loading="lazy" src="https://storage.googleapis.com/a1aa/image/cc09f33f-5d8f-48f9-3eef-b309d65f4361.jpg" width="600"/>
+    </div>
+   </div>
+  </section>
+  <!-- Products Section -->
+  <section class="max-w-7xl mx-auto px-6 py-20" id="products">
+   <h2 class="text-4xl font-playfair font-extrabold text-gray-900 mb-12 text-center">
+    Produk Unggulan
+   </h2>
+   <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol serum wajah mewah berwarna emas dengan latar belakang putih bersih" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/4d3cb0f8-bf71-4b50-f0b4-94856c2750f4.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Serum Wajah Luxury
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Serum anti-aging dengan bahan alami premium untuk kulit bercahaya.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 450.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Lipstik matte eksklusif berwarna merah marun dengan kemasan emas mengkilap" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/f0516dbb-8db7-433c-b360-b55553ef7564.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Lipstik Matte Eksklusif
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Lipstik tahan lama dengan warna intens dan kemasan elegan.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 320.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Pot krim malam anti-aging berwarna putih dengan tutup emas di atas meja marmer hitam" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/f901e36e-c1e6-4ff7-b060-bf038db0b711.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Krim Malam Anti-Aging
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Krim malam yang melembapkan dan mengurangi kerutan secara efektif.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 550.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol parfum eksklusif dengan desain mewah berwarna emas dan hitam di atas meja kayu gelap" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/250b01df-bfd0-494b-ece4-00881f4bf1f5.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Parfum Eksklusif RINACANTIKSHOP
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Aroma mewah yang tahan lama, cocok untuk acara spesial Anda.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 750.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Masker wajah premium berwarna putih dengan kemasan emas di atas latar belakang hitam" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/240c9b53-948e-4384-7217-c6ec4b43dd58.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Masker Wajah Premium
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Masker wajah yang menutrisi dan mencerahkan kulit secara alami.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 280.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol foundation high coverage berwarna beige dengan kemasan elegan berwarna emas" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/9e5f723f-e4ff-466e-2390-d639b27cd278.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Foundation High Coverage
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Foundation tahan lama dengan hasil akhir matte yang flawless.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 400.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Eyeliner liquid precision berwarna hitam dengan kemasan botol kaca transparan dan tutup emas" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/697e6d1b-6009-4931-d1e0-3e4c73f8be6d.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Eyeliner Liquid Precision
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Eyeliner dengan ujung presisi untuk garis mata yang tajam dan tahan lama.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 250.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Blush on silky touch berwarna pink lembut dengan kemasan elegan berwarna emas" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/8982c5c2-a4b5-47c7-ba8e-5d805be21c91.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Blush On Silky Touch
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Blush on dengan tekstur halus dan warna natural yang tahan lama.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 300.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol body lotion luxury berwarna putih dengan tutup emas di atas latar belakang kain sutra krem" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/e1f8ed16-ab97-47a3-6326-c0de3ef0bc5f.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Body Lotion Luxury
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Body lotion dengan aroma lembut dan melembapkan kulit sepanjang hari.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 350.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Highlighter glow essence berwarna emas dengan kemasan botol kaca transparan dan tutup emas" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/1f915bff-fdd1-47e9-189e-9087f9474a91.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Highlighter Glow Essence
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Memberikan kilau alami dan tampilan glowing yang elegan.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 380.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol makeup setting spray berwarna transparan dengan tutup emas di atas latar belakang hitam" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/892b5484-ea34-4303-8f9e-608f9f9ca4e5.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Makeup Setting Spray
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Membuat makeup tahan lama dan segar sepanjang hari.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 290.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Palette eye shadow luxury dengan warna-warna netral dan kemasan emas elegan" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/5b75e426-7db5-44c2-ef37-e278172edcc7.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Eye Shadow Palette Luxury
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Palet warna netral dan glamor untuk berbagai kesempatan.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 600.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Botol facial cleanser premium berwarna putih dengan tutup emas di atas latar belakang marmer putih" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/b05415ed-e36f-4ec0-a12b-a3242a336ba8.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Facial Cleanser Premium
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Pembersih wajah lembut yang membersihkan tanpa membuat kering.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 310.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+    <article class="border border-gray-200 rounded-xl shadow-sm hover:shadow-lg transition overflow-hidden">
+     <img alt="Tube hand cream luxury berwarna putih dengan aksen emas di atas latar belakang kain sutra krem" class="w-full h-64 object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/caa352cf-2a46-4cfc-3ea0-b123850f16c1.jpg" width="400"/>
+     <div class="p-6">
+      <h3 class="text-xl font-semibold text-gray-900 mb-2">
+       Hand Cream Luxury
+      </h3>
+      <p class="text-gray-700 mb-4">
+       Krim tangan yang melembapkan dan memberikan aroma mewah.
+      </p>
+      <p class="text-yellow-600 font-bold text-lg">
+       Rp 270.000
+      </p>
+      <button class="mt-4 w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-2 rounded-lg transition">
+       Tambah ke Keranjang
+      </button>
+     </div>
+    </article>
+   </div>
+  </section>
+  <!-- About Section -->
+  <section class="bg-gray-50 py-20 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16" id="about">
+   <div class="md:w-1/2">
+    <img alt="Interior toko kosmetik mewah dengan rak produk berwarna emas dan pencahayaan hangat yang elegan" class="rounded-3xl shadow-2xl w-full max-w-md mx-auto md:mx-0" height="600" loading="lazy" src="https://storage.googleapis.com/a1aa/image/0104b2cf-9ac9-4c53-d7d8-20bb9eba552b.jpg" width="600"/>
+   </div>
+   <div class="md:w-1/2 max-w-xl text-center md:text-left">
+    <h2 class="text-4xl font-playfair font-extrabold text-gray-900 mb-6">
+     Tentang RINACANTIKSHOP
+    </h2>
+    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+     RINACANTIKSHOP berdedikasi menghadirkan produk kecantikan dan perawatan kulit dengan kualitas premium dan kemewahan. Kami percaya bahwa setiap orang berhak merasakan sentuhan elegan dalam rutinitas kecantikan mereka.
+    </p>
+    <p class="text-gray-700 text-lg leading-relaxed">
+     Dengan koleksi produk eksklusif dan layanan pelanggan terbaik, kami berkomitmen untuk membantu Anda tampil cantik dan percaya diri setiap hari.
+    </p>
+   </div>
+  </section>
+  <!-- Contact Section -->
+  <section class="max-w-7xl mx-auto px-6 py-20" id="contact">
+   <h2 class="text-4xl font-playfair font-extrabold text-gray-900 mb-12 text-center">
+    Hubungi Kami
+   </h2>
+   <div class="max-w-3xl mx-auto bg-white border border-gray-200 rounded-xl shadow-lg p-10">
+    <form action="#" class="space-y-6" method="POST" novalidate="">
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="name">
+       Nama Lengkap
+      </label>
+      <input class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="name" name="name" placeholder="Masukkan nama lengkap Anda" required="" type="text"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="email">
+       Email
+      </label>
+      <input class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="email" name="email" placeholder="Masukkan email Anda" required="" type="email"/>
+     </div>
+     <div>
+      <label class="block text-gray-700 font-semibold mb-2" for="message">
+       Pesan
+      </label>
+      <textarea class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 transition" id="message" name="message" placeholder="Tulis pesan Anda" required="" rows="5"></textarea>
+     </div>
+     <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-3 rounded-lg shadow-md transition" type="submit">
+      Kirim Pesan
+     </button>
+    </form>
+    <div class="mt-10 text-center text-gray-700 space-y-3">
+     <p>
+      <i class="fas fa-phone-alt mr-2 text-yellow-500">
+      </i>
+      +62 812-3456-7890
+     </p>
+     <p>
+      <i class="fas fa-envelope mr-2 text-yellow-500">
+      </i>
+      support@rinacantikshop.id
+     </p>
+     <p>
+      <i class="fas fa-map-marker-alt mr-2 text-yellow-500">
+      </i>
+      Jl. Kemewahan No. 88, Jakarta, Indonesia
+     </p>
+    </div>
+   </div>
+  </section>
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10 mt-20">
+   <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+    <p class="text-sm">
+     © 2024 RINACANTIKSHOP. Semua hak cipta dilindungi.
+    </p>
+    <div class="flex space-x-6 mt-4 md:mt-0">
+     <a aria-label="Facebook" class="hover:text-yellow-400 transition text-lg" href="#">
+      <i class="fab fa-facebook-f">
+      </i>
+     </a>
+     <a aria-label="Instagram" class="hover:text-yellow-400 transition text-lg" href="#">
+      <i class="fab fa-instagram">
+      </i>
+     </a>
+     <a aria-label="Twitter" class="hover:text-yellow-400 transition text-lg" href="#">
+      <i class="fab fa-twitter">
+      </i>
+     </a>
+     <a aria-label="WhatsApp" class="hover:text-yellow-400 transition text-lg" href="#">
+      <i class="fab fa-whatsapp">
+      </i>
+     </a>
+    </div>
+   </div>
+  </footer>
+  <script>
+   const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+ </body>
+</html>
